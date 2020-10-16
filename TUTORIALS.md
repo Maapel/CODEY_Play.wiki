@@ -12,7 +12,7 @@ Then when all options are shown select any option by typing the no. in the begin
 
 The person who gets maximum score wins.
 
-#Play TIC-TAC-TOE on Discord server:
+#Play TIC-TAC-TOE on Discord server:   
 #### SYNTAX - !tic
 
 After sending the command !tic , players who have to play must send "me" in the channel.
@@ -24,7 +24,7 @@ a board is drawn like
 | 7 | 8 | 9 |   
 Type the number at place where you want to place round/cross.
 
-#Play Bollywood.
+#Play Bollywood.   
 ###SYNTAX - !bollywood
 
 
