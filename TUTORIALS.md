@@ -1,8 +1,7 @@
 Welcome to the CODEY_Play wiki!
 
 # PLAY FRIENDS:
-## Syntax - 
-!friends **@player1** **@player2** **[no. of rounds] **
+### Syntax - !friends **@player1** **@player2** **[no. of rounds] **
 
 Game will start.
 
