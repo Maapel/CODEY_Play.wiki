@@ -12,4 +12,16 @@ Then when all options are shown select any option by typing the no. in the begin
 
 The person who gets maximum score wins.
 
--Made by </CODER> (Maadhav Patel)
+#Play TIC-TAC-TOE in Discord server:
+#### SYNTAX - !tic
+
+After sending the command !tic , players who have to play must send "me" in the channel.
+
+**How to put round/cross **
+a board is drawn like
+| 1 | 2 | 3 |
+| 4 | 5 | 6 |
+| 7 | 8 | 9 |
+Type the number at place where you want to place round/cross.
+
+-Created by </CODER> (Maadhav Patel)
