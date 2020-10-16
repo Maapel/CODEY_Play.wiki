@@ -18,7 +18,7 @@ The person who gets maximum score wins.
 After sending the command !tic , players who have to play must send "me" in the channel.
 
 **How to put round/cross **
-a board is drawn like
+a board is drawn like    
 | 1 | 2 | 3 |   
 | 4 | 5 | 6 |   
 | 7 | 8 | 9 |   
